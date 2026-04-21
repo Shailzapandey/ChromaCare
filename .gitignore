@@ -1,0 +1,24 @@
+# ========================
+# ChromaCare .gitignore
+# ========================
+
+# 1. Python Cache & Compiled Files (DO NOT COMMIT THESE)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. Virtual Environments
+venv/
+env/
+.venv/
+
+# 3. Heavy Datasets (Keep data local)
+data/*.csv
+data/*.xlsx
+
+# 4. OS Generated Files
+.DS_Store
+Thumbs.db
+
+# 5. Environment Variables (Security)
+.env

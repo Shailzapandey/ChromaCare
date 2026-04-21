@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Face Recognition</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header>
+      <h2>AI Face Recognition</h2>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Smart Face Recognition System</h1>
+      <p>Upload your image and let AI detect faces instantly.</p>
+      <button onclick="uploadImage()">Upload Image</button>
+    </section>
+
+    <section class="upload">
+      <h2>Upload Your Image</h2>
+      <input type="file" id="fileInput" accept="image/*" />
+
+      <p id="fileName"></p>
+
+      <!-- ✅ Preview Image -->
+      <div class="preview-box">
+        <img id="previewImage" src="" alt="Image Preview" />
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About AI</h2>
+      <p>AI detects and recognizes human faces using advanced algorithms.</p>
+    </section>
+
+    <section id="features" class="features">
+      <h2>How It Works</h2>
+      <div class="feature-box">
+        <div>📸 Upload</div>
+        <div>🤖 Process</div>
+        <div>✅ Result</div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 AI Face Recognition</p>
+    </footer>
+
+    <script src="../app.js"></script>
+  </body>
+</html>

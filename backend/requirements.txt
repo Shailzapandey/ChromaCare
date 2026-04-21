@@ -4,4 +4,7 @@ python-multipart
 pandas
 scikit-learn
 mediapipe
+numpy
+opencv-python
 google-generativeai
+

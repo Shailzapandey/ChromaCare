@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: #111;
+  color: white;
+}
+
+header nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: white;
+  color: #2575fc;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+/* Upload */
+.upload {
+  text-align: center;
+  padding: 40px;
+}
+
+/* ✅ Preview Box */
+.preview-box {
+  margin-top: 20px;
+}
+
+.preview-box img {
+  width: 250px;
+  max-width: 90%;
+  border-radius: 10px;
+  display: none;
+}
+
+/* Features */
+.feature-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.feature-box div {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature-box {
+    flex-direction: column;
+  }
+}
